@@ -1,0 +1,41 @@
+{
+  "name": "statusline-kit",
+  "version": "0.1.0",
+  "description": "A fast Claude Code statusline with threshold colors, presets and a tmux mode for Codex CLI. One zero-dependency bundle.",
+  "type": "module",
+  "license": "MIT",
+  "author": "NHTanvir",
+  "bin": {
+    "statusline-kit": "dist/statusline-kit.mjs"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "test": "vitest run",
+    "bench": "node bench/render.mjs"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "22.20.8",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  },
+  "keywords": [
+    "claude-code",
+    "codex-cli",
+    "statusline",
+    "tmux",
+    "themes",
+    "context-window"
+  ]
+}
