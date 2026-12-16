@@ -1,0 +1,6 @@
+{
+  "lines": ["{model}{sep}{dir}{sep}{git.branch}{sep}{ctx.pct:warn=60,danger=85}{sep}{cost.usd}"],
+  "separator": " ",
+  "powerline": true,
+  "tmuxTemplate": "{model}{sep}{dir}{sep}{ctx.pct:warn=60,danger=85}"
+}

@@ -1,0 +1,8 @@
+{
+  "lines": [
+    "{model}{sep}{cost.usd:warn=5,danger=20}{sep}{duration}{sep}{limit.5h:warn=70,danger=90}{sep}{limit.7d:warn=70,danger=90}"
+  ],
+  "separator": " | ",
+  "powerline": false,
+  "tmuxTemplate": "{model}{sep}{ctx.pct:warn=60,danger=85}"
+}

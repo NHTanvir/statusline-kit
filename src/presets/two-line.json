@@ -1,0 +1,9 @@
+{
+  "lines": [
+    "{model:color=cyan}{sep}{dir}{sep}{git.branch}{git.dirty:hide0}{git.ahead:hide0}",
+    "{ctx.bar:warn=60,danger=85} {ctx.tokens}{sep}{cost.usd}{sep}{limit.5h:warn=70,danger=90}{sep}{mcp:hide0}{sep}{agents:hide0}"
+  ],
+  "separator": " | ",
+  "powerline": false,
+  "tmuxTemplate": "{model}{sep}{dir}{sep}{ctx.bar:warn=60,danger=85}"
+}

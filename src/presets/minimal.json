@@ -1,0 +1,6 @@
+{
+  "lines": ["{model}{sep}{ctx.pct:warn=60,danger=85}"],
+  "separator": " · ",
+  "powerline": false,
+  "tmuxTemplate": "{model}{sep}{ctx.pct:warn=60,danger=85}"
+}
